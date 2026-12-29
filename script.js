@@ -6,31 +6,19 @@ const SECTIONS=[
 ['s','PS supply Be','4.5 to 5.5'],['u','PS UF Be','17-19'],['ff','Fine fibers (ppm)','327'],['ph','Slurry pH','4.2'],
 ['be','12 stage U/F Be','22.7'],['so','Slurry SO2 (ppm)','93'],['gm','Gluten cake moisture (%)','61.6'],
 ['p1','Gluten protein 1 (%)','63.6'],['p2','Gluten protein 2 (%)','64.8'],['sa','Starch addition','1600'],['min','Addition time (minutes)','3'],['gw','G.T wash (times)','3']],
-template:`Merco Section
-{date}
-
-{shift} Shift
-
+template:`*Merco Section*
+*{date}*
+*{shift} Shift*
 PS supply Be= {s}
-
 PS UF Be= {u}
-
 Fine Fibers = {ff} ppm
-
 Slurry PH = {ph}
-
 12stage u/f Be {be}
-
 Slurry SO2= {so} ppm
-
 Gluten cake moisture= {gm}%
-
 Gluten protein = [{p1}%][/{p2}%]
-
 @sa,min|Starch Addition
-
 [{sa}.] [{min} minutes]
-
 G.t wash {gw} time in shift`},
 {key:'grinding',name:'Steeping & Grinding',fields:[
 ['dt','Down time','Nill'],['gr','Shift grind (tons)','87'],['st','Remaining grind steep (name)','H'],['rt','Remaining (tons)','10'],['mm','Grinding maize moisture (%)','40.8'],
@@ -44,7 +32,7 @@ G.t wash {gw} time in shift`},
 ['obs','Other observations']],
 template:`Steeping & Grinding Section
 
-{shift} SHIFT REPORT
+{shift} SHIFT REPORT*
 
 Date: {date}
 
